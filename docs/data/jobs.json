@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T01:40:33+00:00",
- "active_roles": 210,
+ "generated": "2026-12-16T16:25:37+00:00",
+ "active_roles": 216,
  "companies": 20,
  "errors": [
   "Eli Lilly: HTTP Error 422: Unprocessable Entity",
@@ -10,6 +10,290 @@
   "APC Ltd: no validated board - skipped"
  ],
  "jobs": [
+  {
+   "co": "AbbVie",
+   "t": "API Operations Specialist (Part Time) ",
+   "loc": "Sligo",
+   "cty": "Sligo",
+   "d": "2026-12-16",
+   "u": "https://jobs.smartrecruiters.com/AbbVie/3743990017481786",
+   "c": [
+    "dsdp"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "smartrecruiters|AbbVie|3743990017481786",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Alexion Pharmaceuticals",
+   "t": "Principal Data Product Engineer — Data Ontology & Metadata",
+   "loc": "Ireland - Dublin College Park",
+   "cty": "Dublin",
+   "d": "2026-12-16",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Dublin-College-Park/Principal-Data-Product-Engineer---Data-Ontology---Metadata_R-256837",
+   "c": [
+    "dsdp",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Principal-Data-Product-Engineer---Data-Ontology---Metadata_R-256837",
+   "first_seen": "2026-09-06",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Alexion Pharmaceuticals",
+   "t": "Process Maintenance Technician (24-Month Fixed Term Contract)",
+   "loc": "Ireland - Athlone",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Athlone/Process-Maintenance-Technician--24-Month-Fixed-Term-Contract-_R-266747-1",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Athlone/Process-Maintenance-Technician--24-Month-Fixed-Term-Contract-_R-266747-1",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Alexion Pharmaceuticals",
+   "t": "Process Maintenance Technician",
+   "loc": "Ireland - Athlone",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Athlone/Process-Maintenance-Technician_R-266744",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Athlone/Process-Maintenance-Technician_R-266744",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Alexion Pharmaceuticals",
+   "t": "QC Analyst - 24 Month Secondment/FTC",
+   "loc": "Ireland - Athlone",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Athlone/QC-Analyst_R-262306",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Athlone/QC-Analyst_R-262306",
+   "first_seen": "2026-10-21",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "AstraZeneca",
+   "t": "QC Analyst - 24 Month Secondment/FTC",
+   "loc": "Ireland - Athlone",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Ireland---Athlone/QC-Analyst---24-Month-Secondment-FTC_R-262306",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Athlone/QC-Analyst---24-Month-Secondment-FTC_R-262306",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Bristol Myers Squibb",
+   "t": "Asset Management & Reliability Engineer",
+   "loc": "Cruiserath - IE",
+   "cty": "Dublin",
+   "d": "2026-12-16",
+   "u": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cruiserath---IE/Asset-Management---Reliability-Engineer_R1609622",
+   "c": [
+    "dsdp",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Asset-Management---Reliability-Engineer_R1609622",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "GE HealthCare",
+   "t": "Capital Projects Engineering Graduate",
+   "loc": "Cork",
+   "cty": "Cork",
+   "d": "2026-12-16",
+   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/Capital-Projects-Engineering-Graduate_R4046363-1",
+   "c": [
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|gehc|/job/Cork/Capital-Projects-Engineering-Graduate_R4046363-1",
+   "first_seen": "2026-09-23",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Johnson & Johnson",
+   "t": "Release Train Engineer MedTech Transcend",
+   "loc": "Limerick, Ireland",
+   "cty": "Limerick",
+   "d": "2026-12-16",
+   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Limerick-Ireland/Release-Train-Engineer-MedTech-Transcend_R-083005",
+   "c": [
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|jj|/job/Limerick-Ireland/Release-Train-Engineer-MedTech-Transcend_R-083005",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Regeneron",
+   "t": "Associate Manager, Global Development Quality Standards & Continuous Improvement (GDQSCI)",
+   "loc": "Dublin",
+   "cty": "Dublin",
+   "d": "2026-12-16",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Dublin/Associate-Manager--Global-Development-Quality-Standards---Continuous-Improvement--GDQSCI-_R53764",
+   "c": [
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Dublin/Associate-Manager--Global-Development-Quality-Standards---Continuous-Improvement--GDQSCI-_R53764",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Regeneron",
+   "t": "Manager, Regulatory Affairs",
+   "loc": "Dublin",
+   "cty": "Dublin",
+   "d": "2026-12-16",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Dublin/Manager--Regulatory-Affairs_R51613",
+   "c": [
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Dublin/Manager--Regulatory-Affairs_R51613",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Regeneron",
+   "t": "Principal Process Specialist-Manufacturing",
+   "loc": "Limerick",
+   "cty": "Limerick",
+   "d": "2026-12-16",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Limerick/Principal-Process-Specialist-Manufacturing_R53654",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Limerick/Principal-Process-Specialist-Manufacturing_R53654",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Thermo Fisher Scientific",
+   "t": "Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland",
+   "loc": "Athlone, Ireland",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
+   "c": [
+    "dsdp",
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|thermofisher|/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Thermo Fisher Scientific",
+   "t": "Senior Lab Manager",
+   "loc": "Athlone, Ireland",
+   "cty": "Westmeath",
+   "d": "2026-12-16",
+   "u": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
+   "c": [
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|thermofisher|/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "co": "Viatris",
+   "t": "Director of Quality Operations",
+   "loc": "Inverin, County Galway, Ireland",
+   "cty": "Galway",
+   "d": "2026-12-16",
+   "u": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Inverin-County-Galway-Ireland/Director-of-Quality-Assurance-QP_R5671682",
+   "c": [
+    "capa",
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|viatris|/job/Inverin-County-Galway-Ireland/Director-of-Quality-Assurance-QP_R5671682",
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
   {
    "co": "Alexion Pharmaceuticals",
    "t": "College Park Facilities Engineer",
@@ -86,25 +370,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Senior-Qualified-Person_R4050223-1",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "Johnson & Johnson",
-   "t": "Lead Utilities Engineer",
-   "loc": "Ringaskiddy, Cork, Ireland",
-   "cty": "Cork",
-   "d": "2026-12-15",
-   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Ringaskiddy-Cork-Ireland/Lead-Utilities-Engineer_R-109925",
-   "c": [
-    "capa",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Lead-Utilities-Engineer_R-109925",
-   "first_seen": "2026-11-20",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -1135,25 +1400,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/Maintenance-Technician_R-110191",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "Viatris",
-   "t": "Microbiology Lead",
-   "loc": "Inverin, County Galway, Ireland",
-   "cty": "Galway",
-   "d": "2026-12-08",
-   "u": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Inverin-County-Galway-Ireland/Microbiology-Lead_R5675603",
-   "c": [
-    "aseptic",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|viatris|/job/Inverin-County-Galway-Ireland/Microbiology-Lead_R5675603",
-   "first_seen": "2026-11-06",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -2352,23 +2598,6 @@
    "active": true
   },
   {
-   "co": "Regeneron",
-   "t": "Manager, Regulatory Affairs",
-   "loc": "Dublin",
-   "cty": "Dublin",
-   "d": "2026-11-13",
-   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Dublin/Manager--Regulatory-Affairs_R51613",
-   "c": [
-    "qa"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|regeneron|/job/Dublin/Manager--Regulatory-Affairs_R51613",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "co": "Gilead Sciences",
    "t": "Sr Manager, Quality Control",
    "loc": "Ireland - Cork",
@@ -2383,26 +2612,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|gilead|/job/Ireland---Cork/Sr-Manager--Quality-Control_R0056046",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "PCI Pharma Services",
-   "t": "Quality Assurance Regulatory Compliance Specialist",
-   "loc": "Stamullen, Co. Meath, IRL",
-   "cty": "Meath",
-   "d": "2026-11-11",
-   "u": "https://pciservices.wd1.myworkdayjobs.com/en-US/External/job/Stamullen-Co-Meath-IRL/Quality-Assurance-Regulatory-Compliance-Specialist_JR120628",
-   "c": [
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": true,
-   "s": "Pharma & Biologics",
-   "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Quality-Assurance-Regulatory-Compliance-Specialist_JR120628",
-   "first_seen": "2026-11-12",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -2439,23 +2648,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Advanced-Manufacturing-Technician--API--APICOM_R-260579",
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "Regeneron",
-   "t": "Manager Regulatory Affairs",
-   "loc": "Dublin",
-   "cty": "Dublin",
-   "d": "2026-11-10",
-   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Dublin/Manager-Regulatory-Affairs_R51618",
-   "c": [
-    "qa"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|regeneron|/job/Dublin/Manager-Regulatory-Affairs_R51618",
-   "first_seen": "2026-11-11",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -2605,24 +2797,6 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016651846",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "Regeneron",
-   "t": "Automation Engineer",
-   "loc": "Limerick",
-   "cty": "Limerick",
-   "d": "2026-11-05",
-   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Limerick/Automation-Engineer_R51237",
-   "c": [
-    "dsdp",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|regeneron|/job/Limerick/Automation-Engineer_R51237",
-   "first_seen": "2026-10-08",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -3091,23 +3265,6 @@
    "active": true
   },
   {
-   "co": "Thermo Fisher Scientific",
-   "t": "Manager Labs, Pharma",
-   "loc": "Athlone, Ireland",
-   "cty": "Westmeath",
-   "d": "2026-10-09",
-   "u": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
-   "c": [
-    "qa"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|thermofisher|/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "co": "Vantive",
    "t": "Polymer engineer Coop",
    "loc": "Castlebar, Mayo",
@@ -3389,24 +3546,6 @@
    "active": true
   },
   {
-   "co": "Thermo Fisher Scientific",
-   "t": "Group Leader, Biopharma (Core day & Morning shift) - Athlone, Ireland",
-   "loc": "Athlone, Ireland",
-   "cty": "Westmeath",
-   "d": "2026-09-18",
-   "u": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
-   "c": [
-    "dsdp",
-    "qa"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|thermofisher|/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "co": "GE HealthCare",
    "t": "Service - Field Service Engineer (FSE) – Multi-Modality Imaging (MRI / CT / XR / Ultrasound) – Limerick, Ireland",
    "loc": "Remote",
@@ -3421,24 +3560,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Remote/Service---Field-Service-Engineer--FSE----Multi-Modality-Imaging--MRI---CT---XR---Ultrasound----Limerick--Ireland_R4045883-1",
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "co": "Regeneron",
-   "t": "Principal Facilities Engineer",
-   "loc": "Limerick",
-   "cty": "Limerick",
-   "d": "2026-09-08",
-   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Limerick/Principal-Facilities-Engineer_R48619",
-   "c": [
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|regeneron|/job/Limerick/Principal-Facilities-Engineer_R48619",
-   "first_seen": "2026-09-09",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -3926,6 +4047,26 @@
   },
   {
    "co": "Johnson & Johnson",
+   "t": "Lead Utilities Engineer",
+   "loc": "Ringaskiddy, Cork, Ireland",
+   "cty": "Cork",
+   "d": "2026-12-15",
+   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Ringaskiddy-Cork-Ireland/Lead-Utilities-Engineer_R-109925",
+   "c": [
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Lead-Utilities-Engineer_R-109925",
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "expired_on": "2026-12-16"
+  },
+  {
+   "co": "Johnson & Johnson",
    "t": "TDS AD Experienced Scientist",
    "loc": "Ringaskiddy, Cork, Ireland",
    "cty": "Cork",
@@ -4057,6 +4198,26 @@
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/QA-Specialist_R-114786-1",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-14",
+   "active": false,
+   "expired_on": "2026-12-16"
+  },
+  {
+   "co": "Viatris",
+   "t": "Microbiology Lead",
+   "loc": "Inverin, County Galway, Ireland",
+   "cty": "Galway",
+   "d": "2026-12-08",
+   "u": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Inverin-County-Galway-Ireland/Microbiology-Lead_R5675603",
+   "c": [
+    "aseptic",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|viatris|/job/Inverin-County-Galway-Ireland/Microbiology-Lead_R5675603",
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-16",
    "active": false,
    "expired_on": "2026-12-16"
   },
@@ -5052,25 +5213,6 @@
    "expired_on": "2026-11-26"
   },
   {
-   "co": "Alexion Pharmaceuticals",
-   "t": "Principal Data Product Engineer — Data Ontology & Metadata",
-   "loc": "Ireland - Dublin College Park",
-   "cty": "Dublin",
-   "d": "2026-11-19",
-   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Dublin-College-Park/Principal-Data-Product-Engineer---Data-Ontology---Metadata_R-256837",
-   "c": [
-    "dsdp",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Principal-Data-Product-Engineer---Data-Ontology---Metadata_R-256837",
-   "first_seen": "2026-09-06",
-   "last_seen": "2026-11-28",
-   "active": false,
-   "expired_on": "2026-11-29"
-  },
-  {
    "co": "Amgen",
    "t": "Process Development Manager",
    "loc": "Ireland - Dun Laoghaire",
@@ -5291,28 +5433,6 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Head-of-BDS-Engineering_R-264636",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
-   "active": false,
-   "expired_on": "2026-12-02"
-  },
-  {
-   "co": "Alexion Pharmaceuticals",
-   "t": "QC Analyst - 24 Month Secondment/FTC",
-   "loc": "Ireland - Athlone",
-   "cty": "Westmeath",
-   "d": "2026-11-18",
-   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Athlone/QC-Analyst_R-262306",
-   "c": [
-    "aseptic",
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|astrazeneca|/job/Ireland---Athlone/QC-Analyst_R-262306",
-   "first_seen": "2026-10-21",
    "last_seen": "2026-11-30",
    "active": false,
    "expired_on": "2026-12-02"
@@ -6684,6 +6804,27 @@
    "expired_on": "2026-11-26"
   },
   {
+   "co": "PCI Pharma Services",
+   "t": "Quality Assurance Regulatory Compliance Specialist",
+   "loc": "Stamullen, Co. Meath, IRL",
+   "cty": "Meath",
+   "d": "2026-11-11",
+   "u": "https://pciservices.wd1.myworkdayjobs.com/en-US/External/job/Stamullen-Co-Meath-IRL/Quality-Assurance-Regulatory-Compliance-Specialist_JR120628",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": true,
+   "s": "Pharma & Biologics",
+   "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Quality-Assurance-Regulatory-Compliance-Specialist_JR120628",
+   "first_seen": "2026-11-12",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "expired_on": "2026-12-16"
+  },
+  {
    "co": "Regeneron",
    "t": "QC External Lab Coordinator",
    "loc": "Limerick",
@@ -6946,6 +7087,24 @@
   },
   {
    "co": "Regeneron",
+   "t": "Manager Regulatory Affairs",
+   "loc": "Dublin",
+   "cty": "Dublin",
+   "d": "2026-11-10",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Dublin/Manager-Regulatory-Affairs_R51618",
+   "c": [
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Dublin/Manager-Regulatory-Affairs_R51618",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "expired_on": "2026-12-16"
+  },
+  {
+   "co": "Regeneron",
    "t": "Lead Maintenance Technician",
    "loc": "Limerick",
    "cty": "Limerick",
@@ -7104,26 +7263,6 @@
    "last_seen": "2026-11-23",
    "active": false,
    "expired_on": "2026-11-24"
-  },
-  {
-   "co": "GE HealthCare",
-   "t": "Capital Projects Engineering Graduate",
-   "loc": "Cork",
-   "cty": "Cork",
-   "d": "2026-11-09",
-   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/Capital-Projects-Engineering-Graduate_R4046363-1",
-   "c": [
-    "capa",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|gehc|/job/Cork/Capital-Projects-Engineering-Graduate_R4046363-1",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-11-09",
-   "active": false,
-   "expired_on": "2026-11-10"
   },
   {
    "co": "Vantive",
@@ -7430,6 +7569,25 @@
    "last_seen": "2026-11-28",
    "active": false,
    "expired_on": "2026-11-29"
+  },
+  {
+   "co": "Regeneron",
+   "t": "Automation Engineer",
+   "loc": "Limerick",
+   "cty": "Limerick",
+   "d": "2026-11-05",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Limerick/Automation-Engineer_R51237",
+   "c": [
+    "dsdp",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Limerick/Automation-Engineer_R51237",
+   "first_seen": "2026-10-08",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "expired_on": "2026-12-16"
   },
   {
    "co": "Regeneron",
@@ -11247,25 +11405,6 @@
    "last_seen": "2026-11-17",
    "active": false,
    "expired_on": "2026-11-18"
-  },
-  {
-   "co": "Viatris",
-   "t": "Director of Quality Operations",
-   "loc": "Inverin, County Galway, Ireland",
-   "cty": "Galway",
-   "d": "2026-10-07",
-   "u": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Inverin-County-Galway-Ireland/Director-of-Quality-Assurance-QP_R5671682",
-   "c": [
-    "capa",
-    "qa"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|viatris|/job/Inverin-County-Galway-Ireland/Director-of-Quality-Assurance-QP_R5671682",
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-11-03",
-   "active": false,
-   "expired_on": "2026-11-04"
   },
   {
    "co": "AbbVie",
@@ -15114,6 +15253,25 @@
    "last_seen": "2026-09-21",
    "active": false,
    "expired_on": "2026-09-22"
+  },
+  {
+   "co": "Regeneron",
+   "t": "Principal Facilities Engineer",
+   "loc": "Limerick",
+   "cty": "Limerick",
+   "d": "2026-09-08",
+   "u": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Limerick/Principal-Facilities-Engineer_R48619",
+   "c": [
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|regeneron|/job/Limerick/Principal-Facilities-Engineer_R48619",
+   "first_seen": "2026-09-09",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "expired_on": "2026-12-16"
   },
   {
    "co": "Regeneron",
