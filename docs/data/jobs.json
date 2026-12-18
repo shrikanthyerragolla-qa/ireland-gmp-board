@@ -1,15 +1,34 @@
 {
- "generated": "2026-12-17T12:01:39+00:00",
- "active_roles": 216,
+ "generated": "2026-12-18T11:42:58+00:00",
+ "active_roles": 221,
  "companies": 20,
  "errors": [
   "Eli Lilly: HTTP Error 422: Unprocessable Entity",
   "Takeda: HTTP Error 422: Unprocessable Entity",
+  "Viatris: HTTP Error 403: Forbidden",
   "Jazz Pharmaceuticals: HTTP Error 422: Unprocessable Entity",
   "Hovione: no validated board - skipped",
   "APC Ltd: no validated board - skipped"
  ],
  "jobs": [
+  {
+   "co": "Alexion Pharmaceuticals",
+   "t": "Associate Director, Technology Axial – Clinical Supply Business Analyst",
+   "loc": "Ireland - Dublin College Park",
+   "cty": "Dublin",
+   "d": "2026-12-18",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/Ireland---Dublin-College-Park/Associate-Director--Technology-Axial---Clinical-Supply-Business-Analyst_R-266928",
+   "c": [
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Director--Technology-Axial---Clinical-Supply-Business-Analyst_R-266928",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
   {
    "co": "AbbVie",
    "t": "Quality Control Supervisor",
@@ -24,7 +43,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017503296",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -41,7 +60,47 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017502196",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "AstraZeneca",
+   "t": "Senior process Engineer - APICOM",
+   "loc": "Ireland - Dublin College Park",
+   "cty": "Dublin",
+   "d": "2026-12-17",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Ireland---Dublin-College-Park/Senior-process-Engineer---APICOM_R-266843",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Senior-process-Engineer---APICOM_R-266843",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "AstraZeneca",
+   "t": "Process Engineer - APICOM",
+   "loc": "Ireland - Dublin College Park",
+   "cty": "Dublin",
+   "d": "2026-12-17",
+   "u": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Ireland---Dublin-College-Park/Process-Engineer---APICOM_R-266837",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Process-Engineer---APICOM_R-266837",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -60,7 +119,147 @@
    "s": "Pharma & Biologics",
    "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Senior-QA-Manager--EU-Qualified-Person_R1609278",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "Bristol Myers Squibb",
+   "t": "Associate Scientist, Sterile Drug Product, Manufacturing, Science & Technology",
+   "loc": "Cruiserath - IE",
+   "cty": "Dublin",
+   "d": "2026-12-17",
+   "u": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cruiserath---IE/Associate-Scientist--Sterile-Drug-Product--Manufacturing--Science---Technology_R1609490",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Associate-Scientist--Sterile-Drug-Product--Manufacturing--Science---Technology_R1609490",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "GE HealthCare",
+   "t": "Graduate Engineer",
+   "loc": "Cork",
+   "cty": "Cork",
+   "d": "2026-12-17",
+   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/Graduate-Engineer_R4049647-1",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|gehc|/job/Cork/Graduate-Engineer_R4049647-1",
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "Johnson & Johnson",
+   "t": "QC Team Lead (Microbiology)",
+   "loc": "Little Island, Cork, Ireland",
+   "cty": "Cork",
+   "d": "2026-12-17",
+   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Little-Island-Cork-Ireland/QC-Team-Lead--Microbiology-_R-115029",
+   "c": [
+    "aseptic",
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|jj|/job/Little-Island-Cork-Ireland/QC-Team-Lead--Microbiology-_R-115029",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "MSD",
+   "t": "Engineering Specialist",
+   "loc": "IRL - Dublin - Swords (Biotech)",
+   "cty": "Dublin",
+   "d": "2026-12-17",
+   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Dublin---Swords-Biotech/Engineering-Specialist_R429833-1",
+   "c": [
+    "dsdp",
+    "qa"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|msd|/job/IRL---Dublin---Swords-Biotech/Engineering-Specialist_R429833-1",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "MSD",
+   "t": "QC Associate Specialist, Microbiology (Shift Lead)",
+   "loc": "IRL - Louth County - Dundalk",
+   "cty": "Louth",
+   "d": "2026-12-17",
+   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Louth-County---Dundalk/QC-Associate-Specialist--Microbiology--Shift-Lead-_R432427",
+   "c": [
+    "aseptic",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|msd|/job/IRL---Louth-County---Dundalk/QC-Associate-Specialist--Microbiology--Shift-Lead-_R432427",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "MSD",
+   "t": "Manager – Drug Substance Operations - Dundalk",
+   "loc": "IRL - Louth County - Dundalk",
+   "cty": "Louth",
+   "d": "2026-12-17",
+   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Louth-County---Dundalk/Manager---Drug-Substance-Operations---Dundalk_R431608-2",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|msd|/job/IRL---Louth-County---Dundalk/Manager---Drug-Substance-Operations---Dundalk_R431608-2",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "co": "MSD",
+   "t": "Associate Specialist, Operations",
+   "loc": "IRL - Louth County - Dundalk",
+   "cty": "Louth",
+   "d": "2026-12-17",
+   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Louth-County---Dundalk/Associate-Specialist--Operations_R431809-1",
+   "c": [
+    "aseptic",
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|msd|/job/IRL---Louth-County---Dundalk/Associate-Specialist--Operations_R431809-1",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -79,7 +278,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pfizer|/job/Ireland---Dublin---Ringsend/XMLNAME---Incident-Commander--Major-Incident-and-Problem-Manager-_4968307-2",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -97,7 +296,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -114,7 +313,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017481786",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -133,7 +332,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Packaging-Shift-Supervisor_R-266752",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -151,7 +350,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Principal-Data-Product-Engineer---Data-Ontology---Metadata_R-256837",
    "first_seen": "2026-09-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -172,7 +371,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Athlone/Process-Maintenance-Technician--24-Month-Fixed-Term-Contract-_R-266747-1",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -193,7 +392,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Athlone/Process-Maintenance-Technician_R-266744",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -214,7 +413,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Athlone/QC-Analyst_R-262306",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -235,7 +434,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Athlone/QC-Analyst---24-Month-Secondment-FTC_R-262306",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -253,7 +452,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Asset-Management---Reliability-Engineer_R1609622",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -272,7 +471,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Capital-Projects-Engineering-Graduate_R4046363-1",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -291,7 +490,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/Release-Train-Engineer-MedTech-Transcend_R-083005",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -310,7 +509,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Dublin/Associate-Manager--Global-Development-Quality-Standards---Continuous-Improvement--GDQSCI-_R53764",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -327,7 +526,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Dublin/Manager--Regulatory-Affairs_R51613",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -347,7 +546,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Principal-Process-Specialist-Manufacturing_R53654",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -365,7 +564,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -382,7 +581,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -420,28 +619,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/College-Park-Facilities-Engineer_R-262596",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "co": "Bristol Myers Squibb",
-   "t": "Associate Scientist, Sterile Drug Product, Manufacturing, Science & Technology",
-   "loc": "Cruiserath - IE",
-   "cty": "Dublin",
-   "d": "2026-12-15",
-   "u": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cruiserath---IE/Associate-Scientist--Sterile-Drug-Product--Manufacturing--Science---Technology_R1609490",
-   "c": [
-    "aseptic",
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Associate-Scientist--Sterile-Drug-Product--Manufacturing--Science---Technology_R1609490",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -460,7 +638,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Senior-Qualified-Person_R4050223-1",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -481,7 +659,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Senior-Manufacturing-Team-Lead_R-115774",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -499,7 +677,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/Production-Technician_R-116422",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -518,7 +696,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/QC-Analyst_R51275-1",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -538,7 +716,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|sanofi|/job/Waterford/Continuous-Improvement-Specialist--mAbs-_R2882368",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -574,7 +752,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017423146",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -591,7 +769,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017418387",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -610,7 +788,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Global-Transportation-Specialist_R-266511",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -627,7 +805,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Director-Head-of-Quality-Operations-Business-Planning---Performance_R-262247-1",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -646,7 +824,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|msd|/job/IRL---Tipperary---Ballydine/Specialist-S-E---Environmental_R431950",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -665,7 +843,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/CAD-Technician_JR120168-1",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -685,7 +863,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Process-Technician-Serialisation_JR116295",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -705,7 +883,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Facilities-Engineer_JR116885",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -723,7 +901,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pfizer|/job/Ireland---Dublin---Grange-Castle/Supply-Chain-Business-Solutions-Lead_4968487-2",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -742,7 +920,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Remote-Ireland/Field-Application-Scientist--Upstream-BioProcessing_R-01371666-1",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -762,7 +940,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Qualified-Person_R-266438",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -779,7 +957,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Site-Strategy-and-Performance-Lead_R-266069-1",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -796,7 +974,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Director--Digital-Diagnostics---AI_R-258292",
    "first_seen": "2026-09-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -814,7 +992,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|bristolmyerssquibb|/job/Cruiserath---IE/Specialist--Reliability-Technician---GMP-Maintenance--Shift-_R1608748",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -834,7 +1012,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Manufacturing-Process-Specialist--Column-Packing-_R-115308",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -854,7 +1032,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|msd|/job/IRL---Carlow---Carlow/Associate-Director-Quality-Systems---Compliance_R430279-1",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -874,27 +1052,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|msd|/job/IRL---Meath---Dunboyne/Director--Quality-Assurance_R431322",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "co": "MSD",
-   "t": "Mgr, Quality Control (Shift)",
-   "loc": "IRL - Meath - Dunboyne",
-   "cty": "Meath",
-   "d": "2026-12-11",
-   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Meath---Dunboyne/Mgr--Quality-Control--Shift-_R428276-1",
-   "c": [
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|msd|/job/IRL---Meath---Dunboyne/Mgr--Quality-Control--Shift-_R428276-1",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -912,7 +1070,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pfizer|/job/Ireland---Dublin---Ringsend/Senior-Manager--Corporate-Audit_4963160-2",
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -933,7 +1091,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pfizer|/job/Ireland---Dublin---Grange-Castle/Process-Technician--11-Month-Contract-_4969373-1",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -951,7 +1109,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/QA-Specialist--24-7-_R52757",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -970,7 +1128,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Staff-MES-Integration-Analyst_R53614",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -988,7 +1146,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Principal-Facilities-Engineer_R50150",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1007,7 +1165,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Senior-Staff-Scientist---Biopharma_R-01377035",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1024,7 +1182,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017368396",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1045,7 +1203,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|amgen|/job/Ireland---Dublin/Manufacturing-Manager-Secondment_R-263965",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1065,7 +1223,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Director-Process-Engineering---APICOM_R-250294",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1085,7 +1243,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/Manufacturing-Engineering-Team-Lead--Repack-_R-115286",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1105,7 +1263,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Manufacturing-Process-Specialist_R-114496",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1125,7 +1283,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Manufacturing-Process-Specialist-BPS_R-115200",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1145,7 +1303,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|msd|/job/IRL---Meath---Dunboyne/Senior-Specialist-Site-Services-Engineer_R428553-1",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1163,7 +1321,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Drug-Product-Materials-Specialist_R53620-1",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1260,7 +1418,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017342687",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1280,27 +1438,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Quality-Assurance-Lead_R-266167",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "co": "Johnson & Johnson",
-   "t": "2027 Graduate Quality Engineer",
-   "loc": "Limerick, Ireland",
-   "cty": "Limerick",
-   "d": "2026-12-09",
-   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Limerick-Ireland/XMLNAME-2027-Graduate-Quality-Engineer_R-105368",
-   "c": [
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|jj|/job/Limerick-Ireland/XMLNAME-2027-Graduate-Quality-Engineer_R-105368",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1317,7 +1455,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|novartis|/job/Dublin-NOCC/Trial-Vendor-Associate-Director---Global-Clinical-Operations_REQ-10094527-1",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1337,7 +1475,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|sanofi|/job/Waterford/QC-Business-Admin_R2875466-1",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1356,7 +1494,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Director--Manufacturing-Operations_R-260646",
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1376,7 +1514,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/QC-Supervisor--Lab-Support--12-month-fixed-term-contract-_R-266074-1",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1395,7 +1533,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Senior-Specialist--Safety--Health-and-Environment--12-months-Fixed-Term-_R-257399",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1412,7 +1550,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Director--Quality-Risk-Management_R-262336",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1431,7 +1569,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/Maintenance-Technician_R-110191",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1448,7 +1586,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017271637",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1465,7 +1603,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017271596",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1482,7 +1620,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017271467",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1502,7 +1640,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/QC-Lab-Technician--12-month-fixed-term-contract-_R-265935",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1520,7 +1658,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gilead|/job/Ireland---Cork/Financial-Specialist-I_R0056284",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1537,7 +1675,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pfizer|/job/Ireland---Dublin---Ringsend/Manager--Autonomous-Endpoint-Operations_4968813-2",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1555,7 +1693,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Manager--People-Manager---Cell---Molecular-Biology---Athlone_R-01367848",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1572,7 +1710,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017247574",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1591,7 +1729,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Energy-and-Sustainability-Engineer_R-256932",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1611,7 +1749,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Analytical-NPI--Associate-Principal-Scientist---APICOM_R-265840",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1631,7 +1769,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/APICOM-Training-Specialist_R-265709",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1651,7 +1789,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Process-Monitoring---Contamination-Control-Microbiologist_R4049240-1",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1669,7 +1807,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Capital-Projects---Commissioning--Qualification--Validation--CQV--Lead_R4049824",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1686,7 +1824,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|novartis|/job/Dublin-NOCC/Risk-Surveillance-Lead_REQ-10093885-1",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1704,7 +1842,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Manager--Automation-Engineering_JR118190-1",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1721,7 +1859,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Senior-Group-Leader---Cell-Lab_R-01348702-1",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1739,7 +1877,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Associate-Principal-Process-Safety-Engineer_R-265713",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1757,7 +1895,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Desktop-Support-Specialist-II_JR120710",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1777,7 +1915,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Maintenance-Technician_JR118918",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1797,7 +1935,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Maintenance-Technician_JR118917",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1817,7 +1955,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Maintenance-Technician_JR119595",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1835,7 +1973,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Associate-Metrologist_R-01376755-1",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1890,7 +2028,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017185496",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1907,7 +2045,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017177701",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1924,7 +2062,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017177626",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1941,7 +2079,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017176666",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1958,7 +2096,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017176626",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1976,7 +2114,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Limerick-Ireland/VAS-Business-Process-Senior-Manager_R-114292",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1994,7 +2132,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Desktop-Support-Manager--Ireland_JR120625",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2014,7 +2152,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Senior-Specialist--CMC-Regulatory-Affairs---Quality-Compliance_R51749",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2034,7 +2172,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|sanofi|/job/Waterford/Batch-Release-Lead-Qualified-Person_R2871936",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2052,7 +2190,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|vantive|/job/Castlebar-Mayo/Production-Supervisor_JR-199020",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2071,7 +2209,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gsknch|/job/Ireland---Dungarvan/Qualified-Person_550281",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2090,7 +2228,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Principal-IT-Applications-Analyst--DevOps---Data-Operations-_R53232",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2107,7 +2245,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Remote---Ireland/Senior-Manager-GD-GCP-Auditing_R53388",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2127,7 +2265,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Senior-Scientist--Cell---Molecular-Biology---Athlone_R-01369047",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2145,7 +2283,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|vantive|/job/Castlebar-Mayo/Health---Safety-Specialist_JR-197876",
    "first_seen": "2026-09-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2163,7 +2301,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|vantive|/job/Castlebar-Mayo/IT-Manufacturing-Relationship-Manager--MRM-_JR-198902",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2180,7 +2318,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017122817",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2199,7 +2337,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|baxter|/job/Dublin/Engineering-Lead_JR-213828-1",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2217,7 +2355,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|novartis|/job/Dublin-NOCC/Associate-Director--Process-Effectiveness-and-Monitoring_REQ-10093496-1",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2238,7 +2376,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|amgen|/job/Ireland---Dun-Laoghaire/Senior-Maintenance-Technician---Shift-Role--24-7-_R-261275-1",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2259,7 +2397,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|amgen|/job/Ireland---Dun-Laoghaire/Sr-Maintenance-Technician---Inspection---Packaging--24-7-Shift-_R-261277-1",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2278,7 +2416,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/Senior-Director-Quality-and-Compliance-Operations_R4049818-1",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2312,7 +2450,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017107746",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2329,7 +2467,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017107256",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2347,7 +2485,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Cork/PDx-Contrast-Media-Engineering---Maintenance-Leader_R4050020-1",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2364,7 +2502,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017091516",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2381,7 +2519,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|novartis|/job/Dublin-NOCC/HEOR-Solutions-Manager_REQ-10091343-1",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2401,7 +2539,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Calibration-Tech_R48771",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2418,7 +2556,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017053086",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2435,7 +2573,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990017028906",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2452,7 +2590,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Supervisor--Biopharma_R-01351146",
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2472,7 +2610,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/Associate-Director--Process-Engineering_JR120285",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2492,26 +2630,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Dundalk-Co-Louth-IRL/Quality-Operations-Technician-Dundalk_JR119890",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "co": "GE HealthCare",
-   "t": "QC People Team Leader - Equipment & Projects",
-   "loc": "Cork",
-   "cty": "Cork",
-   "d": "2026-11-18",
-   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/QC-People-Team-Leader---Equipment---Projects_R4049429-1",
-   "c": [
-    "capa",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|gehc|/job/Cork/QC-People-Team-Leader---Equipment---Projects_R4049429-1",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2529,27 +2648,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Study-Lead---Inhalation_R-01368234",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "co": "Johnson & Johnson",
-   "t": "Staff Engineer Injection Molding",
-   "loc": "Limerick, Ireland",
-   "cty": "Limerick",
-   "d": "2026-11-17",
-   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Limerick-Ireland/Staff-Engineer-Injection-Molding_R-095420-1",
-   "c": [
-    "capa",
-    "dsdp",
-    "qa",
-    "val"
-   ],
-   "fit": false,
-   "s": "Pharma & Biologics",
-   "id": "workday|jj|/job/Limerick-Ireland/Staff-Engineer-Injection-Molding_R-095420-1",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2568,7 +2667,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/CMBL---Scientist-I_R-01367934-1",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2588,7 +2687,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Senior-Scientist--Biopharma---Athlone_R-01355457",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2606,7 +2705,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gilead|/job/Ireland---Cork/Sr-Manager--Quality-Control_R0056046",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2623,7 +2722,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016755086",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2642,7 +2741,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|astrazeneca|/job/Ireland---Dublin-College-Park/Advanced-Manufacturing-Technician--API--APICOM_R-260579",
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2659,7 +2758,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Maintenance-Technician_R52811",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2754,7 +2853,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gilead|/job/Ireland---Cork/Manufacturing-Engineer-III_R0055384-2",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2773,7 +2872,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Dundalk-Co-Louth-IRL/Production-Training-Specialist_JR120480-1",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2791,7 +2890,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016651846",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2809,7 +2908,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Associate-Scientist---Biopharma--Core---Evening-Shift---Athlone--Ireland_R-01280104",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2827,7 +2926,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Scientist-I-Pharma_R-01372492-1",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2844,7 +2943,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|bristolmyerssquibb|/job/Dublin---IE/Manager--Architecture---Components_R1604338-1",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2882,7 +2981,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016524356",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2998,7 +3097,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016489736",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3017,7 +3116,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|ipsen|/job/Dublin/Maintenance-Manager_R-22732",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3035,7 +3134,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Manufacturing-Support-Technician_R52670",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3053,7 +3152,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Associate-Biotech-Production-Specialist_R52669",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3071,7 +3170,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/QA-Auditor-I_R-01366639",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3090,7 +3189,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Cork-Co-Ireland/Lab-Support-Engineer---Client-dedicated_R-01373618",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3108,7 +3207,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Facilities-Specialist-Mechanical-Technical-Facilities-Expert_R-01358797",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3126,7 +3225,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016182583",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3143,7 +3242,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990016172541",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3161,7 +3260,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Project-Engineer_R47148",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3179,7 +3278,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Facilities-Engineer_R47620",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3238,7 +3337,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Staff-Scientist---Pharma_R-01369402",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3255,7 +3354,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Manager---Pharma-Analytical-lab_R-01363149",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3275,7 +3374,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|vantive|/job/Castlebar-Mayo/Polymer-engineer-Coop_JR-198284",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3315,7 +3414,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Scientist-II--LCMS_R-01369085",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3332,7 +3431,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Scientist-II--Cell---Molecular-Biology---Core-hours_R-01348908",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3349,7 +3448,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Study-Lead---Extractable---Leachables_R-01369087",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3406,7 +3505,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Study-Lead---Pharma_R-01370386",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3427,7 +3526,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|amgen|/job/Ireland---Dun-Laoghaire/Sr-Automation-Engineer---Packaging_R-250474",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3444,7 +3543,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Stamullen-Co-Meath-IRL/IRE-Progamme-Manager_JR118502",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3464,7 +3563,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Research-Scientist--Biopharma--Core-Shift-_R-01353160-1",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3482,7 +3581,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Dublin/Associate-Director--Global-Patient-Safety-Standards---Training_R50969",
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3501,7 +3600,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|pciservices|/job/Dundalk-Co-Louth-IRL/Quality-Manager---Pharmaceutical-Distribution_JR119687",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3519,7 +3618,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gilead|/job/Ireland---Cork/Senior-Manager--Master-Data-Governance---Data-Lead_R0047916",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3536,7 +3635,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Dublin/Director--Global-Patient-Safety-Sciences-Delivery---Rare-Disease_R50470",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3554,7 +3653,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|gehc|/job/Remote/Service---Field-Service-Engineer--FSE----Multi-Modality-Imaging--MRI---CT---XR---Ultrasound----Limerick--Ireland_R4045883-1",
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3572,7 +3671,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|vantive|/job/Castlebar-Mayo/Product-Development-Engineer_JR-197613",
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3589,7 +3688,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990014966976",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3606,7 +3705,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990014945266",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3625,7 +3724,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Associate-Manager-Quality-Control--Microbiology-_R46658",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3645,7 +3744,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Project-Engineer_R49585",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3665,7 +3764,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Senior-Mechanical-Engineer_R49590",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3684,7 +3783,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Sr-QA-Validation-Specialist_R49428",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3703,7 +3802,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Senior-QA-Validation-Specialist_R48401",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3723,7 +3822,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|regeneron|/job/Limerick/Project-Engineer_R49773",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3760,7 +3859,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Scientist-II--Biopharma---Core-or-evening-shift_R-01348910",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3797,7 +3896,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|novartis|/job/Dublin-NOCC/Senior-Scientific-Engagement---Program-Manager_REQ-10084541-1",
    "first_seen": "2026-09-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3854,7 +3953,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|thermofisher|/job/Athlone-Ireland/Supervisor--People-Manager---Biopharma---Athlone--Ireland_R-01342566",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3891,7 +3990,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990013928286",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3927,7 +4026,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990013659886",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -3944,7 +4043,7 @@
    "s": "Pharma & Biologics",
    "id": "smartrecruiters|AbbVie|3743990013615156",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -4018,7 +4117,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|jj|/job/Ringaskiddy-Cork-Ireland/Manager--Safe-Fleet-Process-Owner_R-073354-1",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -4036,7 +4135,7 @@
    "s": "Pharma & Biologics",
    "id": "workday|amgen|/job/Ireland---Dun-Laoghaire/Sr-Associate-Tax_R-196841",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -4078,6 +4177,27 @@
    "last_seen": "2026-12-14",
    "active": false,
    "expired_on": "2026-12-16"
+  },
+  {
+   "co": "MSD",
+   "t": "Mgr, Quality Control (Shift)",
+   "loc": "IRL - Meath - Dunboyne",
+   "cty": "Meath",
+   "d": "2026-12-11",
+   "u": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IRL---Meath---Dunboyne/Mgr--Quality-Control--Shift-_R428276-1",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|msd|/job/IRL---Meath---Dunboyne/Mgr--Quality-Control--Shift-_R428276-1",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-17",
+   "active": false,
+   "expired_on": "2026-12-18"
   },
   {
    "co": "Alexion Pharmaceuticals",
@@ -4193,6 +4313,27 @@
    "last_seen": "2026-12-09",
    "active": false,
    "expired_on": "2026-12-10"
+  },
+  {
+   "co": "Johnson & Johnson",
+   "t": "2027 Graduate Quality Engineer",
+   "loc": "Limerick, Ireland",
+   "cty": "Limerick",
+   "d": "2026-12-09",
+   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Limerick-Ireland/XMLNAME-2027-Graduate-Quality-Engineer_R-105368",
+   "c": [
+    "capa",
+    "dsdp",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|jj|/job/Limerick-Ireland/XMLNAME-2027-Graduate-Quality-Engineer_R-105368",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-12-17",
+   "active": false,
+   "expired_on": "2026-12-18"
   },
   {
    "co": "MSD",
@@ -5639,6 +5780,26 @@
   },
   {
    "co": "GE HealthCare",
+   "t": "QC People Team Leader - Equipment & Projects",
+   "loc": "Cork",
+   "cty": "Cork",
+   "d": "2026-11-18",
+   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/QC-People-Team-Leader---Equipment---Projects_R4049429-1",
+   "c": [
+    "capa",
+    "qa",
+    "val"
+   ],
+   "fit": false,
+   "s": "Pharma & Biologics",
+   "id": "workday|gehc|/job/Cork/QC-People-Team-Leader---Equipment---Projects_R4049429-1",
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-17",
+   "active": false,
+   "expired_on": "2026-12-18"
+  },
+  {
+   "co": "GE HealthCare",
    "t": "Compliance Specialist",
    "loc": "Cork",
    "cty": "Cork",
@@ -5972,25 +6133,25 @@
    "expired_on": "2026-12-02"
   },
   {
-   "co": "GE HealthCare",
-   "t": "Graduate Engineer",
-   "loc": "Cork",
-   "cty": "Cork",
+   "co": "Johnson & Johnson",
+   "t": "Staff Engineer Injection Molding",
+   "loc": "Limerick, Ireland",
+   "cty": "Limerick",
    "d": "2026-11-17",
-   "u": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Cork/Graduate-Engineer_R4049647-1",
+   "u": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Limerick-Ireland/Staff-Engineer-Injection-Molding_R-095420-1",
    "c": [
-    "aseptic",
     "capa",
     "dsdp",
-    "qa"
+    "qa",
+    "val"
    ],
    "fit": false,
    "s": "Pharma & Biologics",
-   "id": "workday|gehc|/job/Cork/Graduate-Engineer_R4049647-1",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "id": "workday|jj|/job/Limerick-Ireland/Staff-Engineer-Injection-Molding_R-095420-1",
+   "first_seen": "2026-10-28",
+   "last_seen": "2026-12-17",
    "active": false,
-   "expired_on": "2026-11-29"
+   "expired_on": "2026-12-18"
   },
   {
    "co": "Johnson & Johnson",
