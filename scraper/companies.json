@@ -248,7 +248,8 @@
         "apc",
         "apcltd"
       ],
-      "board": null
+      "board": "apc",
+      "last_validated": "2026-12-22"
     }
   ]
 }
